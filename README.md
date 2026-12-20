@@ -27,5 +27,5 @@ PerfStation is a separate product, not a replacement: [how they differ](https://
  
 #### 📫 Find me on
  
-[LinkedIn](https://www.linkedin.com/in/REPLACE-ME) · [X](https://twitter.com/ludeknovy)
+[LinkedIn](https://www.linkedin.com/in/ludek-novy-4b6205a3/) · [X](https://twitter.com/ludeknovy)
  
